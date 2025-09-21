@@ -1,0 +1,24 @@
+# depslib dependency file v1.0
+1667468468 source:c:\users\david\desktop\universidad\asignaturas\tercer cuatrimestre\algoritmos y estructuras de datos i\práctica\proyecto\proyectoaedi\main.cpp
+	<iostream>
+	<list>
+	"Mapa.h"
+
+1667467932 c:\users\david\desktop\universidad\asignaturas\tercer cuatrimestre\algoritmos y estructuras de datos i\práctica\proyecto\proyectoaedi\mapa.h
+	<iostream>
+	<list>
+	"TablaHash.h"
+
+1667553414 source:c:\users\david\desktop\universidad\asignaturas\tercer cuatrimestre\algoritmos y estructuras de datos i\práctica\proyecto\proyectoaedi\mapa.cpp
+	"Mapa.h"
+
+1667467944 c:\users\david\desktop\universidad\asignaturas\tercer cuatrimestre\algoritmos y estructuras de datos i\práctica\proyecto\proyectoaedi\tablahash.h
+	<list>
+	<iostream>
+	"Lugar.h"
+
+1667467955 c:\users\david\desktop\universidad\asignaturas\tercer cuatrimestre\algoritmos y estructuras de datos i\práctica\proyecto\proyectoaedi\lugar.h
+
+1667558206 source:c:\users\david\desktop\universidad\asignaturas\tercer cuatrimestre\algoritmos y estructuras de datos i\práctica\proyecto\proyectoaedi\tablahash.cpp
+	"TablaHash.h"
+
